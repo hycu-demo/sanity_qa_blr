@@ -1,7 +1,0 @@
-name: Daily action 20261216
-description: "Added by daily_changes 2026-12-16 10:51"
-runs:
-  using: composite
-  steps:
-    - shell: bash
-      run: echo daily 20261216
